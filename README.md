@@ -1,6 +1,6 @@
 # ·影
 
-稳定版 **1.0.02**
+稳定版 **1.0.03**
 
 ## 功能
 
@@ -16,7 +16,7 @@
 
 插件下载链接：
 
-https://raw.githubusercontent.com/hlcyybb/ying/main/Ying-1.0.02.dylib.b64
+https://raw.githubusercontent.com/hlcyybb/ying/main/Ying-1.0.03.dylib.b64
 
 更新链接：
 
