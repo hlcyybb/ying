@@ -16,7 +16,7 @@
 
 插件下载链接：
 
-https://raw.githubusercontent.com/hlcyybb/ying/main/Ying.dylib.b64
+https://raw.githubusercontent.com/hlcyybb/ying/main/Ying-1.0.02.dylib.b64
 
 更新链接：
 
