@@ -1,8 +1,8 @@
 {
   "name": "·影",
-  "version": "1.0.09",
-  "downloadURL": "https://raw.githubusercontent.com/hlcyybb/ying/main/Ying-1.0.09.dylib.b64",
+  "version": "1.0.67",
+  "downloadURL": "https://raw.githubusercontent.com/hlcyybb/ying/main/Ying-1.0.67.dylib.b64",
   "encoding": "base64",
-  "sha256": "f1f678478c4761488052f1d987fff18527d689ff4f9470055205ea0e7b95e541",
-  "size": 2256424
+  "sha256": "17dcc7548423e19f64d3cce2d02c22f241003572d58b349d95e4021e2640f615",
+  "size": 2256288
 }
